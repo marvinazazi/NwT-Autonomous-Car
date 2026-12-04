@@ -249,3 +249,5 @@ void loop() {
     stopVehicle();
   }
 }
+
+// Next: Implement obstacle avoidance.
