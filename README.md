@@ -1,2 +1,2 @@
 # NwT-Autonomous-Car
-Arduino-based autonomous navigation, soon to be scaled up with Google Gemini API-driven decision-making.
+A simple Arduino school project. I'm learning how to control motors and use ultrasonic sensors to detect obstacles. I plan to extend the project with more advanced features, such as integrating the Google Gemini API for intelligent decision-making, similar to the robotic arm I'm currently working on.
